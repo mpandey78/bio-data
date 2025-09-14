@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Manish Pandey – Marriage Biodata</title>
+<link rel="icon" type="image/x-icon" href="https://i.postimg.cc/FKBN3pkF/Ganesh-Wallpaper-Png-removebg-preview.png">
+
+<style>
+  :root{
+    --brown:#8b4a17;         /* headline & border color */
+    --brown-2:#a35a23;       /* subtle decorations */
+    --text:#222;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    background:#faf7f3;
+    color:var(--text);
+    font:16px/1.5 "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+    position: relative; /* Needed for pseudo-element positioning */
+  }
+
+  /* page */
+  .page{
+    width:900px;                /* ~A4 aspect */
+    max-width:calc(100vw - 32px);
+    margin:15px auto;
+    background:#ffffff6e;
+    position:relative;
+    padding:36px 48px 42px;
+    border:4px solid var(--brown);
+    border-radius:6px;
+  }
+
+  /* Background image with opacity on the .page class */
+  .page::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("https://i.postimg.cc/Y0PNYJf2/645f2a5a5de7f1001d9fa072.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.1; /* Adjust opacity here */
+    z-index: -1; /* Place behind other content */
+    border-radius: 6px; /* Match the parent's border-radius */
+  }
+
+  /* thin inner rule like the sample */
+  .page::after{
+    content:"";
+    position:absolute; inset:12px;
+    border:2px solid var(--brown);
+    border-radius:4px;
+    pointer-events:none;
+  }
+
+  /* ===== Corner floral ornaments (pure CSS with SVG data-URI) ===== */
+  .orn{
+    --sz:112px;
+    position:absolute;
+    width:var(--sz); height:var(--sz);
+    background:
+      url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'>\
+<g fill='none' stroke='%238b4a17' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'>\
+<path d='M6 114c48-30 18-64 78-102'/>\
+<path d='M30 90c10 4 19-7 13-16-10 3-15 10-13 16Z' fill='%23a35a23'/>\
+<path d='M56 70c10 4 19-7 13-16-10 3-15 10-13 16Z' fill='%23a35a23'/>\
+<path d='M88 34c8 6 18 1 18-9-8 1-14 5-18 9Z' fill='%23a35a23'/>\
+<circle cx='18' cy='104' r='3' fill='%238b4a17'/>\
+<circle cx='44' cy='84' r='3' fill='%238b4a17'/>\
+<circle cx='70' cy='64' r='3' fill='%238b4a17'/>\
+</g></svg>") center/contain no-repeat;
+    z-index:2;
+  }
+  .orn.tl{top:10px; left:10px;}
+  .orn.tr{top:10px; right:10px; transform:scaleX(-1)}
+  .orn.bl{bottom:-15px; left:10px; transform:scaleY(-0.5)}
+  .orn.br{bottom:-10px; right:10px; transform:scale(-1,-0.6)}
+
+  /* header */
+  .header{
+    text-align:center;
+    margin-top:12px;
+    margin-bottom:12px;
+    position:relative;
+    z-index:3; /* above inner rule */
+  }
+  .ganesh{
+    width:88px; height:88px; margin:0 auto 6px;
+  }
+  .mantra{
+    color:var(--brown);
+    font-weight:700;
+    letter-spacing:.3px;
+    margin:0 0 6px;
+  }
+
+  /* sections */
+  h2.section-title{
+    color:var(--brown);
+    margin:22px 0 12px;
+    font-size:22px;
+    letter-spacing:.3px;
+  }
+
+  /* layout for personal (left info + photo on right) */
+  .grid{
+    display:grid;
+    grid-template-columns: 1fr 240px;
+    gap:24px;
+    align-items:start;
+  }
+
+  /* tables */
+  table{
+    width:100%;
+    border-collapse:separate;
+    border-spacing:0 6px; /* row gaps like the sample */
+  }
+  th,td{vertical-align:top}
+  .label{
+    width:240px;
+    font-weight:700;
+    color:#332;
+    position:relative;
+    padding-right:14px;
+  }
+  .label::after{
+    content:":";
+    position:absolute; right:4px;
+  }
+  .value{color:#111}
+
+  /* photo */
+  .photo{
+    width:100%;
+    max-width:200px;
+    aspect-ratio:3/3.7;
+    object-fit:cover;
+    border:3px solid var(--brown);
+    border-radius:10px;
+  }
+
+  /* footer contact spacing tweak */
+  .contact table{border-spacing:0 8px}
+
+  /* print/download */
+  .toolbar{
+    display:flex; gap:5px; justify-content:flex-end;
+    width:900px; max-width:calc(100vw - 32px);
+    margin:15px auto 0;
+  }
+  .btn{
+    border:2px solid var(--brown);
+    color:var(--brown);
+    background:#fff;
+    padding:8px 14px; border-radius:999px;
+    font-weight:600; cursor:pointer;
+  }
+  .btn:hover{background:#fff7f0}
+
+  @media print {
+    /* General print styles for single-page layout */
+    body {
+      background: #fff; /* White background for printing */
+      /* Crucial for printing backgrounds and colors */
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .toolbar {
+      display: none; /* Hide the download button */
+    }
+
+    .page {
+      margin: 0;
+      width: auto;
+      border: 4px solid var(--brown); /* Re-enabled border */
+      box-shadow: none;
+      padding: 10px 20px; /* Reduced padding */
+    }
+
+    .page::before {
+      display: block; /* Ensure the pseudo-element is visible */
+    }
+
+    .page::after {
+      display: block; /* Re-enabled the inner border */
+    }
+
+    .orn {
+      display: block; /* Re-enabled the ornaments */
+    }
+
+    /* Adjust image sizes for print */
+    .header img {
+      height: 100px;
+    }
+    
+    .photo {
+      max-width: 150px;
+    }
+    
+    /* Adjust font and spacing for print */
+    h2.section-title {
+      font-size: 16pt;
+      margin: 16px 0 8px;
+    }
+
+    table {
+      border-spacing: 0 4px;
+      font-size: 11pt; /* Smaller font size for tables */
+    }
+
+    .grid {
+        gap: 12px;
+    }
+  }
+  @media(max-width:600px){
+    .page{
+      max-width:calc(100vw - -165px);
+      margin:10px;
+    }
+    .grid {
+    display: grid;
+    grid-template-columns: 1fr 100px;
+    gap: 24px;
+    align-items: start;
+}.label{
+  width:155px;
+}
+.header{
+  margin:0px;
+}
+  }
+</style>
+</head>
+<body>
+
+  <div class="toolbar">
+  <button class="btn" onclick="switchLanguage('english')">English</button>
+  <button class="btn" onclick="switchLanguage('hindi')">हिन्दी</button>
+  <button class="btn" onclick="switchLanguage('sanskrit')">संस्कृतम्</button>
+  <button class="btn" onclick="window.print()">Download PDF</button>
+</div>
+
+<main class="page" role="document" aria-label="Marriage Biodata of Manish Pandey">
+  <!-- corner ornaments -->
+  <i class="orn tl" aria-hidden="true"></i>
+  <i class="orn tr" aria-hidden="true"></i>
+  <i class="orn bl" aria-hidden="true"></i>
+  <i class="orn br" aria-hidden="true"></i>
+
+  <!-- header -->
+  <header class="header">
+
+   <img src="https://i.postimg.cc/FKBN3pkF/Ganesh-Wallpaper-Png-removebg-preview.png" height="150px" alt="Ganesh-Wallpaper-Png" border="0">
+    <p class="mantra">ॐ श्री गणेशाय नमः</p>
+  </header>
+
+  <!-- PERSONAL DETAILS -->
+  <section>
+    <h2 class="section-title" data-key="personal">PERSONAL DETAILS</h2>
+    <div class="grid">
+      <div>
+        <table>
+          <tr><td class="label" data-key="name">Name</td><td class="value" data-key="nameValue">Manish Pandey</td></tr>
+          <tr><td class="label" data-key="dob">Date of Birth</td><td class="value" data-key="dobValue">15/03/1995</td></tr>
+          <tr><td class="label" data-key="height">Height</td><td class="value" data-key="heightValue">5'7"</td></tr>
+          <tr><td class="label" data-key="pob">Place of Birth</td><td class="value" data-key="pobValue">Siwan, Bihar</td></tr>
+          <tr><td class="label" data-key="religion">Religion</td><td class="value" data-key="religionValue">Hindu</td></tr>
+          <tr><td class="label" data-key="caste">Caste</td><td class="value" data-key="casteValue">Brahman</td></tr>
+          <tr><td class="label" data-key="rashi">Rashi</td><td class="value" data-key="rashiValue">Gemini (Mithuna)</td></tr>
+          <tr><td class="label" data-key="manglik">Manglik</td><td class="value" data-key="manglikValue">No</td></tr>
+          <tr><td class="label" data-key="gotra">Gotra</td><td class="value" data-key="gotraValue">Bharadwaj</td></tr>
+          <tr><td class="label" data-key="complexion">Complexion</td><td class="value" data-key="complexionValue">Fair</td></tr>
+          <tr><td class="label" data-key="education">Higher Education</td><td class="value" data-key="educationValue">B.Tech in Information Technology</td></tr>
+          <tr><td class="label" data-key="job">Job/Occupation</td><td class="value" data-key="jobValue">Software Engineer</td></tr>
+        </table>
+      </div>
+      <div><img class="photo" src="https://i.postimg.cc/ncxhcsGr/manish-sign.png" alt="Profile Photo"></div>
+    </div>
+  </section>
+
+  <!-- FAMILY DETAILS -->
+  <section>
+    <h2 class="section-title" data-key="family">FAMILY DETAILS</h2>
+    <table>
+      <tr><td class="label" data-key="fatherName">Father's Name</td><td class="value" data-key="fatherNameValue">Sri Pashupati Nath Pandey</td></tr>
+      <tr><td class="label" data-key="fatherOcc">Father's Occupation</td><td class="value" data-key="fatherOccValue">Lecturer</td></tr>
+      <tr><td class="label" data-key="motherName">Mother's Name</td><td class="value" data-key="motherNameValue">Smt Kumkum Devi</td></tr>
+      <tr><td class="label" data-key="motherOcc">Mother's Occupation</td><td class="value" data-key="motherOccValue">Housewife</td></tr>
+      <tr><td class="label" data-key="siblings">Siblings</td><td class="value" data-key="siblingsValue">3 Sisters</td></tr>
+    </table>
+  </section>
+
+  <!-- CONTACT DETAILS -->
+  <section>
+    <h2 class="section-title" data-key="contact">CONTACT DETAILS</h2>
+    <table>
+      <tr><td class="label" data-key="phone">Contact Number</td><td class="value" data-key="phoneValue">9934086741, 8864078113</td></tr>
+      <tr><td class="label" data-key="address">Address</td><td class="value" data-key="addressValue">Bhitauli, Kumhati, Siwan, Bihar 841235</td></tr>
+    </table>
+  </section>
+</main>
+<div id="debugger-console"><br></div>
+
+
+<script>
+  /* const mainContent = document.querySelector('.page'); */
+  // Store the initial HTML content to revert to if a change is detected
+  /* const initialHTML = mainContent.innerHTML; */
+
+  function logDebug(message) {
+    const consoleDiv = document.getElementById('debugger-console');
+    const timestamp = new Date().toLocaleTimeString();
+    consoleDiv.innerHTML += `[${timestamp}] ${message}<br>`;
+    consoleDiv.scrollTop = consoleDiv.scrollHeight; // Auto-scroll to the bottom
+  }
+
+  const mainContent = document.querySelector('.page');
+  let initialHTML = mainContent.innerHTML; // baseline
+
+  const translations = {
+    english: { personal:"PERSONAL DETAILS", name:"Name", nameValue:"Manish Pandey",
+      dob:"Date of Birth", dobValue:"15/03/1995", height:"Height", heightValue:"5'7\"",
+      pob:"Place of Birth", pobValue:"Siwan, Bihar", religion:"Religion", religionValue:"Hindu",
+      caste:"Caste", casteValue:"Brahman", rashi:"Rashi", rashiValue:"Gemini (Mithuna)",
+      manglik:"Manglik", manglikValue:"No", gotra:"Gotra", gotraValue:"Bharadwaj",
+      complexion:"Complexion", complexionValue:"Fair", education:"Higher Education",
+      educationValue:"B.Tech in Information Technology", job:"Job/Occupation", jobValue:"Software Engineer",
+      family:"FAMILY DETAILS", fatherName:"Father's Name", fatherNameValue:"Sri Pashupati Nath Pandey",
+      fatherOcc:"Father's Occupation", fatherOccValue:"Lecturer", motherName:"Mother's Name",
+      motherNameValue:"Smt Kumkum Devi", motherOcc:"Mother's Occupation", motherOccValue:"Housewife",
+      siblings:"Siblings", siblingsValue:"3 Sisters", contact:"CONTACT DETAILS",
+      phone:"Contact Number", phoneValue:"9934086741, 8864078113",
+      address:"Address", addressValue:"Bhitauli, Kumhati, Siwan, Bihar 841235",
+      mantra:"ॐ श्री गणेशाय नमः"},
+    hindi: { personal:"व्यक्तिगत विवरण", name:"नाम", nameValue:"मनीष पांडेय",
+      dob:"जन्म तिथि", dobValue:"१५/०३/१९९५", height:"लम्बाई", heightValue:"५'७\"",
+      pob:"जन्म स्थान", pobValue:"सीवान, बिहार", religion:"धर्म", religionValue:"हिन्दू",
+      caste:"जाति", casteValue:"ब्राह्मण", rashi:"राशि", rashiValue:"मिथुन",
+      manglik:"मांगलिक", manglikValue:"नहीं", gotra:"गोत्र", gotraValue:"भरद्वाज",
+      complexion:"वर्ण", complexionValue:"गोरा", education:"उच्च शिक्षा",
+      educationValue:"बी.टेक (सूचना प्रौद्योगिकी)", job:"नौकरी/व्यवसाय", jobValue:"सॉफ्टवेयर इंजीनियर",
+      family:"परिवार विवरण", fatherName:"पिता का नाम", fatherNameValue:"श्री पशुपति नाथ पांडेय",
+      fatherOcc:"पिता का व्यवसाय", fatherOccValue:"लेक्चरर", motherName:"माता का नाम",
+      motherNameValue:"श्रीमती कुमकुम देवी", motherOcc:"माता का व्यवसाय", motherOccValue:"गृहिणी",
+      siblings:"भाई-बहन", siblingsValue:"३ बहनें", contact:"संपर्क विवरण",
+      phone:"संपर्क संख्या", phoneValue:"९९३४०८६७४१, ८८६४०७८११३",
+      address:"पता", addressValue:"भितौली, कुम्हटी, सीवान, बिहार ८४१२३५",
+      mantra:"ॐ श्री गणेशाय नमः"},
+    sanskrit: { personal:"व्यक्तिगत विवरणः", name:"नाम", nameValue:"मनीषः पाण्डेयः",
+      dob:"जन्मतिथि", dobValue:"१५/०३/१९९५", height:"आयामः", heightValue:"५'७\"",
+      pob:"जन्मस्थानम्", pobValue:"सीवानम्, बिहारः", religion:"धर्मः", religionValue:"हिन्दुः",
+      caste:"जातिः", casteValue:"ब्राह्मणः", rashi:"राशिः", rashiValue:"मिथुनः",
+      manglik:"मांगलिकः", manglikValue:"नास्ति", gotra:"गोत्रम्", gotraValue:"भरद्वाजः",
+      complexion:"वर्णः", complexionValue:"शुक्लवर्णः", education:"उच्चशिक्षा",
+      educationValue:"प्रौद्योगिकी बी.टेक", job:"व्यवसायः", jobValue:"सङ्गणक अभियन्ता",
+      family:"परिवारविवरणम्", fatherName:"पितुः नाम", fatherNameValue:"श्री पशुपति नाथ पाण्डेयः",
+      fatherOcc:"पितुः व्यवसायः", fatherOccValue:"उपदेशकः", motherName:"मातुः नाम",
+      motherNameValue:"श्रीमती कुमकुम देवी", motherOcc:"मातुः व्यवसायः", motherOccValue:"गृहिणी",
+      siblings:"भ्रातृ-भगिन्यः", siblingsValue:"३ भगिन्यः", contact:"सम्पर्क विवरणम्",
+      phone:"सम्पर्कसंख्या", phoneValue:"९९३४०८६७४१, ८८६४०७८११३",
+      address:"पता", addressValue:"भितौली, कुम्हटी, सीवानम्, बिहारः ८४१२३५",
+      mantra:"ॐ श्री गणेशाय नमः"}
+  };
+
+  function switchLanguage(lang) {
+    localStorage.setItem("lang", lang);
+    document.querySelectorAll("[data-key]").forEach(el => {
+      const key = el.getAttribute("data-key");
+      if (translations[lang][key]) {
+        el.textContent = translations[lang][key];
+      }
+    });
+    // ✅ Update baseline so observer accepts the new language as safe
+    initialHTML = mainContent.innerHTML;
+  }
+
+  // MutationObserver: revert only if tampering occurs
+  const observer = new MutationObserver(() => {
+    if (mainContent.innerHTML !== initialHTML) {
+      console.warn("Unauthorized change detected. Reverting...");
+      mainContent.innerHTML = initialHTML;
+    }
+  });
+  observer.observe(mainContent, {childList:true, subtree:true, characterData:true});
+
+  // Disable right-click + dev tools shortcuts
+  document.addEventListener("contextmenu", e => e.preventDefault());
+  document.addEventListener("keydown", e => {
+    if (e.keyCode === 123 || (e.ctrlKey && e.shiftKey && (e.keyCode === 73 || e.keyCode === 74)) || (e.ctrlKey && e.keyCode === 85)) {
+      e.preventDefault();
+    }
+  });
+  function toggleDebugConsole() {
+    const consoleDiv = document.getElementById('debugger-console');
+    if (consoleDiv.style.display === 'none' || consoleDiv.style.display === '') {
+      consoleDiv.style.display = 'block';
+      logDebug("Debugger console opened.");
+    } else {
+      consoleDiv.style.display = 'none';
+      logDebug("Debugger console closed.");
+    }
+  }
+
+  // Set up a MutationObserver to watch for changes
+  /* const observer = new MutationObserver((mutationsList, observer) => {
+    // Log the detection of a change
+    logDebug("DOM change detected. Reverting content.");
+
+    // Disconnect the observer to prevent a recursive loop
+    // (reverting the content will trigger another mutation)
+    observer.disconnect();
+
+    // Revert the content back to its original state
+    mainContent.innerHTML = initialHTML;
+
+    // Re-connect the observer to continue watching for changes
+    observer.observe(mainContent, {
+      childList: true,
+      subtree: true,
+      characterData: true
+    });
+
+  }); */
+
+  // Start observing the main content area for changes
+  observer.observe(mainContent, {
+    childList: true,       // Watch for addition/removal of nodes
+    subtree: true,         // Watch all descendants of the main content
+    characterData: true    // Watch for changes to the text content
+  });
+  
+  // ===============================================
+  // Other security-related JS
+  // ===============================================
+
+  // Disable right click
+  document.addEventListener("contextmenu", event => {
+    event.preventDefault();
+  });
+
+  // Disable certain key combinations
+  document.addEventListener("keydown", function(e) {
+    if (
+      e.keyCode === 123 || // F12
+      (e.ctrlKey && e.shiftKey && (e.keyCode === 73 || e.keyCode === 74)) || // Ctrl+Shift+I/J
+      (e.ctrlKey && e.keyCode === 85) // Ctrl+U
+    ) {
+      e.preventDefault();
+      logDebug(`Blocked keyboard shortcut for key code: ${e.keyCode}.`);
+    }
+  });
+
+
+window.onload = function() {
+    const savedLang = localStorage.getItem("lang") || "english";
+    switchLanguage(savedLang);
+  };  
+</script>
+
+</body>
+</html>
